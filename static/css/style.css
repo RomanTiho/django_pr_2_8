@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; }
+table { border-collapse: collapse; }
+td { width: 20px; height: 20px; border: 1px solid #ccc; }
+.wall { background-color: black; }
+.path { background-color: white; }
+.solution { background-color: green; } 
+button { margin: 10px; }

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабіринт з гарантованим шляхом</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <h1>Генерація лабіринту</h1>
+    <form method="post">
+        {% csrf_token %}
+        <p>
+            <label for="n">Розмір N×N (5–50):</label><br>
+            <input type="number" id="n" name="n" min="5" max="50" value="20" required>
+        </p>
+        <p>
+            <label for="density">Щільність стін (0.0 – 0.9):</label><br>
+            <input type="number" id="density" name="density" step="0.05" min="0.0" max="0.9" value="0.4" required>
+        </p>
+        <button type="submit">Згенерувати лабіринт</button>
+    </form>
+</body>
+</html>
